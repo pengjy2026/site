@@ -1,0 +1,67 @@
+.md-nav__list {
+    list-style:none;
+    margin-left: .3em;
+    margin-top: .3em;
+    margin-bottom: .3em;
+    padding-left: 0em;
+}
+/*
+设置图片
+*/
+.md-content img,
+.md-content p img,
+.md-content div img {
+    display: block !important;
+    margin: 1rem auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+}
+/*
+设置侧边栏属性
+*/
+.md-sidebar--primary{
+    position: fixed;/*!important 慎用*/
+    overflow-y:visible;
+    flex-shrink: fixed;
+    left:0vw;
+    width:12vw;
+    top: 0;
+    bottom: 0;
+}
+
+.md-sidebar--secondary{
+    position:fixed !important;
+    right:0.5vw;
+    width:12vw;
+    top: 0;
+    bottom: 0;
+}
+
+.md-content{    
+    margin-left: 13vw !important;
+    margin-right: 13vw !important;
+    /* 限制最大宽度，确保不会溢出 */
+    max-width: calc(100vw - 26vw) !important;
+    /* 内容超出自动隐藏 */
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+.md-header__inner{
+    max-width: none !important;
+    padding:0.5vw 1vw !important;
+    justify-content: flex-start !important;
+}
+
+.md-header__title{
+    margin-left: 0vw !important;
+}
+
+.md-header__source,
+.md-header__topic{
+    margin-left: 1vw !important;
+}
+
+.md-tabs__list{
+    margin-left: -11vw !important;
+}
